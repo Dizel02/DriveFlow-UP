@@ -80,12 +80,12 @@ def export_table_pdf(filepath, title, author_fio, headers, rows):
     col_w = 275 / max(1, len(headers))
     pdf.set_fill_color(230, 238, 250)
     for h in headers:
-        pdf.cell(col_w, 8, str(h)[:28], border=1, fill=True)
+        pdf.cell(col_w, 8, str(h)[:23], border=1, fill=True)
     pdf.ln()
 
     for r in rows:
         for val in r:
-            pdf.cell(col_w, 7, str(val)[:28], border=1)
+            pdf.cell(col_w, 7, str(val)[:23], border=1)
         pdf.ln()
 
     pdf.ln(6)
